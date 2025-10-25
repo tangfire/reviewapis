@@ -38,14 +38,14 @@ service Review {
 	// 商家申述评价
 	rpc AppealReview(AppealReviewRequest) returns (AppealReviewReply){
 		option (google.api.http) = {
-			post: "business/v1/review/appeal",
+			post: "/v1/review/appeal",
 			body:"*"
 		};
 	}
 
 	rpc AuditAppeal (AuditAppealRequest) returns (AuditAppealReply){
 		option (google.api.http) = {
-			post:"operation/v1/api/http",
+			post:"/v1/api/http",
 			body: "*"
 		};
 	}
